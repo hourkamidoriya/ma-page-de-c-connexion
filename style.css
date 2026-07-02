@@ -1,0 +1,116 @@
+*{
+  margin: 0;
+  padding: 0;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+body{
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url("devil-may-cry-3840x2160-26087.png");
+  background-position: center;
+  background-size: cover;
+  
+}
+h1{
+  margin-top: 25px;
+}
+form{
+  width: 420px;
+  backdrop-filter: blur(5px);
+  border-radius: 12px;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  border: blue 3px solid;
+}
+.input_box{
+  margin-top: 25px;
+
+}
+.input_box input{
+  width: 80%;
+  height: 45px;
+  border-radius: 30px;
+  font-size: large;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  padding-right: 52px;
+  outline: none;
+  transition: 0.5s;
+  background-color: transparent;
+}
+p{
+  margin-top: 20px;
+}
+
+.BTconnect button{
+  
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  height: 40px;
+  width: 90%;
+  border-radius: 20px;
+  transition: 0.5s;
+  
+}
+#specialP {
+  margin-top: 15px;
+  margin-bottom: 15px;
+  text-decoration: none;
+  transition: 05s;
+}
+.BTconnect button:hover{
+  width: 100%;
+  background-color: blue;
+
+}
+p a{
+  color: aqua;
+  font-size: larger;
+  transition: 0.5s;
+  
+}
+p a:hover{
+  color: rgb(0, 255, 85);
+  font-size: x-large;
+}
+#chek{
+  margin-right: 5px;
+}
+.input_box input:hover{
+  width: 85%;
+  height: 45px;
+
+  
+}
+#jjk{
+  transition: 0.5s;
+  font-size: large;
+}
+#jjk:hover{
+  color: rgb(18, 223, 96);
+  font-size: x-large;
+  
+}
+.img1{
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  left: 826px;
+  top: 265px;
+
+ 
+}
+.img2{
+  position: absolute;
+  width: 30px;
+  height: 30px;
+  left: 830px;
+  top: 340px;
+ 
+ 
+}
